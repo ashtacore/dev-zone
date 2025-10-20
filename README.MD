@@ -10,13 +10,13 @@ This project aims to demonstrate how a **full chat experience** — messaging, f
 The focus is on simplicity, performance, and leveraging the distributed nature of Cloudflare’s edge network.
 
 ### Core Features
-- ✅ 1:1 private chats  
-- ✅ Group chat rooms  
-- ✅ Personal notes (self-chat)  
-- ✅ File & image sharing via R2  
-- ✅ Realtime updates with Durable Objects  
-- ✅ D1-backed persistent chat history  
-- ✅ Fully serverless — no dedicated backend servers
+- ⬜ 1:1 private chats  
+- ⬜ Group chat rooms  
+- ⬜ Personal notes (self-chat)  
+- ⬜ File & image sharing via R2  
+- ⬜ Realtime updates with Durable Objects  
+- ⬜ D1-backed persistent chat history  
+- ⬜ Fully serverless — no dedicated backend servers
 
 
 ## 🧱 Architecture Overview
