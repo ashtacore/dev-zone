@@ -1,0 +1,21 @@
+{
+  "name": "dev-zone",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "author": "ashtacore",
+  "license": "MIT",
+  "type": "commonjs",
+  "private": true,
+  "workspaces": [
+    "ws/web",
+    "ws/worker"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace web\" \"npm run dev --workspace worker\"",
+    "build": "npm run build --workspace web && npm run build --workspace worker"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
